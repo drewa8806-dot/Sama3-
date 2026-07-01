@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* كود إخفاء العلامة المائية تماماً */
+div[class*="arena"], 
+iframe[src*="arena"], 
+[id*="arena-badge"], 
+.built-with-arena,
+[content*="arena"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
